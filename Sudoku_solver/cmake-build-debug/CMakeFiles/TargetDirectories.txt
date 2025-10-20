@@ -1,0 +1,3 @@
+C:/Users/Dani/Documents/ClionProjects/hf01_skeleton/cmake-build-debug/CMakeFiles/hf01_skeleton.dir
+C:/Users/Dani/Documents/ClionProjects/hf01_skeleton/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Dani/Documents/ClionProjects/hf01_skeleton/cmake-build-debug/CMakeFiles/rebuild_cache.dir
